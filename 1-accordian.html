@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Accordian Component</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Inter", sans-serif;
+        color: #343a40;
+        line-height: 1;
+      }
+      .accordian {
+        width: 750px;
+        margin: 200px auto;
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+      }
+      .icon {
+        width: 24px;
+        height: 24px;
+        stroke: #0c8599;
+      }
+      .number,
+      .text {
+        font-weight: 500;
+        font-size: 26px;
+        /* color: #0c8599; */
+      }
+      .number {
+        color: #343a4068;
+      }
+      .hidden-box {
+        display: none;
+        flex-direction: column;
+        gap: 30px;
+        grid-column: 2;
+      }
+      .hidden-box p {
+        /* font-weight: 500; */
+        line-height: 1.6;
+      }
+      .hidden-box ul {
+        margin-left: 19px;
+        line-height: 1.8;
+        color: rgba(0, 0, 0, 0.527);
+      }
+      .item {
+        box-shadow: 0 0 32px 0px rgba(0, 0, 0, 0.268);
+        padding: 30px;
+        display: grid;
+        grid-template-columns: auto 1fr auto;
+        column-gap: 24px;
+        row-gap: 32px;
+        align-items: center;
+      }
+      .open {
+        border-top: 4px solid #0c8599;
+      }
+      .open .hidden-box {
+        display: flex;
+      }
+
+      .open .number,
+      .open .text {
+        color: #0c8599;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="accordian">
+      <div class="item">
+        <div class="number">01</div>
+        <div class="text">Where are these chairs assembled?</div>
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke-width="1.5"
+          stroke="currentColor"
+          class="icon"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="m19.5 8.25-7.5 7.5-7.5-7.5"
+          />
+        </svg>
+        <div class="hidden-box">
+          <p>
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Voluptas
+            quia delectus temporibus! Facilis, nihil accusantium? Doloremque
+            mollitia veritatis minima autem necessitatibus molestiae alias ipsum
+            labore ipsam, fugiat velit vero recusandae.
+          </p>
+          <ul class="hidden-items">
+            <li>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</li>
+            <li>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit Rem.
+            </li>
+            <li>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Vitae et
+              illum.
+            </li>
+            <li>Lorem ipsum dolor sit amet consectetur adipisicing.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="item open">
+        <div class="number">02</div>
+        <div class="text">How long do I have to return my chair?</div>
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke-width="1.5"
+          stroke="currentColor"
+          class="icon"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="m19.5 8.25-7.5 7.5-7.5-7.5"
+          />
+        </svg>
+        <div class="hidden-box">
+          <p>
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Voluptas
+            quia delectus temporibus! Facilis, nihil accusantium? Doloremque
+            mollitia veritatis minima autem necessitatibus molestiae alias ipsum
+            labore ipsam, fugiat velit vero recusandae.
+          </p>
+          <ul class="hidden-items">
+            <li>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</li>
+            <li>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit Rem.
+            </li>
+            <li>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Vitae et
+              illum.
+            </li>
+            <li>Lorem ipsum dolor sit amet consectetur adipisicing.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="item">
+        <div class="number">03</div>
+        <div class="text">How long do I have to return my chair?</div>
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke-width="1.5"
+          stroke="currentColor"
+          class="icon"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="m19.5 8.25-7.5 7.5-7.5-7.5"
+          />
+        </svg>
+        <div class="hidden-box">
+          <p>
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Voluptas
+            quia delectus temporibus! Facilis, nihil accusantium? Doloremque
+            mollitia veritatis minima autem necessitatibus molestiae alias ipsum
+            labore ipsam, fugiat velit vero recusandae.
+          </p>
+          <ul class="hidden-items">
+            <li>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</li>
+            <li>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit Rem.
+            </li>
+            <li>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Vitae et
+              illum.
+            </li>
+            <li>Lorem ipsum dolor sit amet consectetur adipisicing.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>carousel component</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: "Inter", sans-serif;
+        color: #000000d3;
+        line-height: 1;
+      }
+      .carousel {
+        width: 800px;
+        margin: 100px auto;
+        display: flex;
+        background-color: #0c8599;
+        padding: 30px;
+        padding-left: 86px;
+        padding-right: 44px;
+        gap: 86px;
+        align-items: center;
+        position: relative;
+        border-radius: 10px;
+      }
+      img {
+        height: 200px;
+        transform: scale(1.5);
+        border-radius: 10px;
+        box-shadow: 0 0 20px 0 rgba(0, 0, 0, 0.314);
+      }
+      .testimonial-text {
+        font-weight: 500;
+        font-size: 18px;
+        color: #fff;
+        line-height: 1.5;
+        margin-bottom: 32px;
+      }
+      .testimonial-author {
+        color: #fff;
+        font-size: 14px;
+        margin-bottom: 4px;
+      }
+      .testimonial-job {
+        color: #fff;
+        font-size: 12px;
+      }
+      .btn-left,
+      .btn-right {
+        width: 40px;
+        height: 40px;
+        background-color: #fff;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: none;
+        position: absolute;
+        box-shadow: 0 0 20px 0px rgba(0, 0, 0, 0.225);
+        cursor: pointer;
+      }
+      .btn-left {
+        left: 0;
+        top: 50%;
+        transform: translate(-50%, -50%);
+      }
+      .btn-right {
+        right: 0;
+        top: 50%;
+        transform: translate(50%, -50%);
+      }
+      .btn-icon {
+        width: 24px;
+        height: 24px;
+        stroke: #0c8599;
+      }
+      .dots {
+        position: absolute;
+        left: 50%;
+        bottom: 0;
+        transform: translate(-50%, 32px);
+        display: flex;
+
+        gap: 12px;
+        cursor: pointer;
+      }
+      .dot {
+        width: 12px;
+        height: 12px;
+        border: 2px solid #0c8599;
+        border-radius: 50%;
+      }
+      .btn--1 {
+        background-color: #0c8599;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="carousel">
+      <img src="maria.jpg" alt="Just maria image" />
+      <blockquote class="testimonial">
+        <p class="testimonial-text">
+          "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Facere
+          cupiditate nisi nesciunt obcaecati adipisci, rem, tenetur quas ipsam
+          fugit."
+        </p>
+        <p class="testimonial-author">Maria de Almedia</p>
+        <p class="testimonial-job">Senior Product Manager at EDP Comercial</p>
+      </blockquote>
+      <button class="btn-left">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke-width="1.5"
+          stroke="currentColor"
+          class="btn-icon"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="M15.75 19.5 8.25 12l7.5-7.5"
+          />
+        </svg>
+      </button>
+      <button class="btn-right">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke-width="1.5"
+          stroke="currentColor"
+          class="btn-icon"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="m8.25 4.5 7.5 7.5-7.5 7.5"
+          />
+        </svg>
+      </button>
+      <div class="dots">
+        <button class="dot btn--1">&nbsp;</button>
+        <button class="dot">&nbsp;</button>
+        <button class="dot">&nbsp;</button>
+        <button class="dot">&nbsp;</button>
+      </div>
+    </div>
+  </body>
+</html>
